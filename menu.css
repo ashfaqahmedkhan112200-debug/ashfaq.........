@@ -1,0 +1,228 @@
+*{
+     padding: 0%;
+     margin: 0%;
+}
+/* Navbar */
+.navbar {
+    width: 100%;
+    height: 400px;
+    background: #ffffff;
+    background-image: url(./image/Aristo-Hero.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+.nav-right {
+    width: 12%;
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-left li a{
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: larger;
+}
+.nav-right li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: larger;
+}
+
+.nav-left li a:hover {
+    color: #bab0b0;
+}
+.nav-right li a:hover {
+    color: #bab0b0;
+}
+.nav-left{
+    width: 30%;
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    justify-content: right;
+}
+.BUTTON{
+    padding: 15px 18px 15px 18px; 
+    border-radius: 15px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background: transparent;
+    color: #8f7759;
+    border: 2px solid #8f7759;
+    cursor: pointer;
+}
+.BUTTON:hover{
+     background: #8f7759;
+     color: #ffffff;
+}
+.ordernow{
+    width: 18%;
+    
+}
+.para-menu{
+    font-size: xx-large;
+    font-weight: 20px;
+    color: #ffffff;
+    text-align: center;
+    margin: 150px 0px 0px 0px;
+}
+.para-2{
+    color: #ffffff;
+    font-size: large;
+     text-align: center;
+     margin: 15px 400px 0px 400px;
+}
+
+/* POP UP .......................................................... */
+.main-container{
+     background: #000000;
+     padding: 20px 0px 0px 0px;
+}
+.main-heading{
+      justify-self: center;
+      box-shadow: 10px 10px 40px 5px ;
+      height: 300px;
+      margin: 100px 0px 0px 0px;
+}
+
+.plater-con{ 
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    text-align: center;
+    padding: 50px 0px 50px 0px;
+    
+
+}
+.product-card{
+     width: 300px;
+    height: 500px;
+    background-color: #d5d5d5;
+    border-radius: 12px;  
+    box-shadow: 10px 10px 40px 5px ;
+    overflow: hidden;
+}
+.card-img{
+     width: 300px;
+     height: 300px;
+     object-fit: cover;
+     border-radius: 12px 12px 0px 0px;
+     transition: transform 0.4s ease;
+}
+.card-img:hover {
+  transform: scale(1.1);
+}
+.product-card p{
+     padding: 5px;
+     text-align: center;
+     font-weight: bolder;
+     font-size: large;
+      font-family: 'Times New Roman', Times, serif;
+}
+.product-card h3{
+      padding: 20px 0px 5px 0px;
+     text-align: center;
+     font-weight: bolder;
+     font-size: x-large;
+      font-family: 'Times New Roman', Times, serif;
+}
+.order{
+     padding: 10px 30px 10px 30px;
+     font-family: 'Times New Roman', Times, serif;
+     cursor: pointer;
+     font-size: larger;
+     font-weight: bolder;
+     background-color: #0b2c2d;
+     border-radius: 12px;
+     color: #ffffff ;
+     margin: 25px 0px 0px 0px ;
+}
+.banner{
+    justify-self: center;
+    padding: 100px 0px 0px 0px ;
+}
+.banner-img {
+    justify-self: center;
+    box-shadow: 10px 10px 40px 5px rgba(0,0,0,0.3);
+    height: 300px;
+    border-radius: 15px;
+}
+
+
+/* .....popup......... */
+
+.popup {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.8);
+  z-index: 9999;
+}
+
+.popup-content {
+  background: #fff;
+  width: 70%;
+  margin: 5% auto;
+  padding: 20px;
+  border-radius: 10px;
+  position: relative;
+}
+
+.close-btn {
+  position: absolute;
+  right: 15px;
+  top: 10px;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.popup-grid {
+  display: flex;
+  gap: 20px;
+}
+
+.popup-img {
+  width: 400px;
+  height: 240px;
+  border-radius: 10px;
+}
+
+.order-btn {
+  padding: 12px 30px;
+  background: #0b2c2d;
+  color: white;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 12px;
+  margin: 10px 0px 0px 0px;
+}
+#popupName {
+    padding: 20px 0px 10px 0px;
+}
+#popupPrice {
+    padding: 0px 0px 10px 0px;
+}
+#rs {
+   padding: 0px 0px 10px 0px; 
+}
+#popupDesc {
+   padding: 0px 0px 10px 0px;  
+}
+
+
+
+
+

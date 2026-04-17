@@ -1,0 +1,505 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Navbar */
+.navbar {
+    width: 100%;
+    height: 730px;
+    background: #ffffff;
+    background-image: url(./image/Aristo-Hero.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+.nav-right {
+    width: 12%;
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-left li a{
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: larger;
+}
+.nav-right li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: larger;
+}
+
+.nav-left li a:hover {
+    color: #bab0b0;
+}
+.nav-right li a:hover {
+    color: #bab0b0;
+}
+.nav-left{
+    width: 30%;
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    justify-content: right;
+}
+.BUTTON{
+    padding: 15px 18px 15px 18px; 
+    border-radius: 15px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background: transparent;
+    color: #8f7759;
+    border: 2px solid #8f7759;
+    cursor: pointer;
+}
+.BUTTON:hover{
+     background: #8f7759;
+     color: #ffffff;
+}
+.ordernow{
+    width: 18%;
+    
+}
+.div-con{
+    justify-self: center;
+    text-align: center;
+}
+.para-1{
+    color: #ffffff;
+    font-size: 70px;
+    justify-self: center;
+    margin-top: 330px;
+}
+.para-2{
+    color: #ffffff;
+    padding: 15px;
+    font-size: 18px;
+}
+.button-1{
+    display: flex;
+     gap: 20px;
+     justify-self: center;
+}
+.btn{
+   padding: 15px 40px 15px 40px; 
+    border-radius: 15px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background: transparent;
+    color: #8f7759;
+    border: 2px solid #8f7759;
+    cursor: pointer;
+    margin-top: 30px;
+}
+.btn:hover{
+     background: #8f7759;
+     color: #ffffff;
+}
+       
+      /* RESERVATION POTION */
+
+.main-con{
+    width: 100%;
+    display: flex;
+    background-color: #966f3f;
+
+}
+.res-con{
+    width: 50%;
+    justify-self: end;
+    text-align: center;
+}
+.res-p{
+    font-size: 60px;
+    color: #ffffff;
+    padding: 20px 10px 10px 10px;
+    margin-left: 120px;
+}
+.p-2{
+    font-size: 17px;
+    padding: 20px 10px 50px 10px;
+    color: #ffffff;
+    margin-left: 210px;
+}
+.name{
+    display: block;
+    justify-self: left;
+    margin-left: 240px;
+    padding: 20px 20px 5px 0px;
+    font-size: 25px;
+    font-weight: 700;
+    color: #ffffff;
+}
+#name{
+   padding: 14px 400px 14px 0px;
+   border-radius: 12px;
+   margin-left: 230px;
+   margin-bottom: 20px;
+   background-color: #966f3f;
+   border: 1px solid #ffffff;
+}
+.contact{
+    display: block;
+    justify-self: left;
+    margin-left: 240px;
+    padding: 20px 20px 5px 0px;
+    font-size: 25px;
+    font-weight: 700;
+    color: #ffffff;
+}
+#contact{
+     padding: 14px 400px 14px 0px;   
+      border-radius: 12px;
+     margin-left: 230px;
+     margin-bottom: 20px;
+     background-color: #966f3f;
+     border: 1px solid #ffffff;
+}
+.email{
+    display: block;
+    justify-self: left;
+    margin-left: 240px;
+    padding: 20px 20px 5px 0px;
+    font-size: 25px;
+    font-weight: 700;
+    color: #ffffff;
+}
+#email{
+     padding: 14px 400px 14px 0px;
+     border-radius: 12px;
+     margin-left: 230px;
+     margin-bottom: 20px;
+     background-color: #966f3f;
+     border: 1px solid #ffffff;
+}
+.guest{
+    display: block;
+    justify-self: left;
+    margin-left: 240px;
+    padding: 20px 20px 5px 0px;
+    font-size: 25px;
+    font-weight: 700;
+    color: #ffffff;
+}
+#guest{
+     padding: 14px 400px 14px 0px;
+     border-radius: 12px;
+     margin-left: 230px;
+     margin-bottom: 20px;
+     background-color: #966f3f;
+     border: 1px solid #ffffff;
+}
+.date{
+    display: block;
+    justify-self: left;
+    margin-left: 240px;
+    padding: 20px 20px 5px 0px;
+    font-size: 25px;
+    font-weight: 700;
+    color: #ffffff;
+}
+#date{
+     padding: 14px 450px 14px 0px;
+     border-radius: 12px;
+     margin-left: 230px;
+     margin-bottom: 20px;
+     background-color: #966f3f;
+     border: 1px solid #ffffff;
+     color: #ffffff;
+}
+.time{
+    display: block;
+    justify-self: left;
+    margin-left: 240px;
+    padding: 20px 20px 5px 0px;
+    font-size: 25px;
+    font-weight: 700;
+    color: #ffffff;
+}
+#time{
+     padding: 14px 480px 14px 0px;
+     border-radius: 12px;
+     margin-left: 230px;
+     margin-bottom: 40px;
+     background-color: #966f3f;
+     border: 1px solid #ffffff;
+     color: #ffffff;
+}
+.res-img{
+    width: 50%;
+    text-align: center;
+    align-self: center;
+    margin-top: 150px;
+}
+input::placeholder {
+  color: rgb(255, 255, 255);
+  text-align: center;
+}
+.btn-con{
+     margin: 0px 100px 80px 0px;
+}
+.res-btn{
+    padding: 15px 50px 15px 50px; 
+    border-radius: 15px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background: transparent linear-gradient(116deg, #966f3f 0%, #483C2D 100%);
+    color: #ffffff;
+    border: 2px solid #966f3f;
+    cursor: pointer;
+    font-size: medium;
+}
+.res-btn:hover{
+     background: transparent linear-gradient(116deg, #8f7759 0%, #3c3227 100%);
+     color: #ffffff;
+}
+.success-box {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background-color: #28a745;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 8px;
+  font-size: 16px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  display: none;
+  animation: slideIn 0.5s ease;
+}
+
+/* animation */
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+/* GALLERY POTION............................................... */
+
+
+.gallery{
+   background: #000000;
+   text-align: center;
+    gap: 20px;
+}
+.gallery-con{
+   gap: 30px;
+}
+.g1{
+   font-size: xx-large;
+   font-weight: bolder;
+   color: #ffffff;
+   text-align: center;
+   padding: 80px 0px 0px 0px;
+   
+}
+.g2{
+   color: #966f3f;
+   text-align: center;
+   padding: 40px 0px 100px 0px;
+   font-weight: 17px;
+   font-size: 17px;
+}
+.gimg{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+     transition: 0.3s;
+}
+/* Hover effect */
+.gimg:hover {
+  transform: scale(1.05);
+}
+
+/* Grid layout */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+/* Make text span full width */
+.gallery-con {
+  grid-column: span 3;
+}
+
+/* Responsive (mobile) */
+@media (max-width: 768px) {
+  .gallery {
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .gallery-con {
+    grid-column: span 1;
+  }
+}
+
+/* CONTACT POTION ......................... */
+
+.contact-con{
+     background: #000000;
+     width: 100%;}
+.CON-P{
+    font-size: 55px;
+    font-weight: bolder;
+    text-align: center;
+    color: #ffffff;
+    padding: 150px 0px 50px 0px;
+}
+.con-p1{
+    color: #ffffff;
+    text-align: center;
+    padding: 0px 0px 60px 0px;
+    margin: 0px 400px 0px 400px;
+}
+.container{
+    display: flex;
+    background: #000000;
+}
+.iframe{
+   width: 50%;
+}
+.map{
+    width: 100%;
+}
+.info{
+   width: 5%;
+   text-align: center;
+   margin: 0px 0px 0px 40px;
+}
+.div-info{
+    width: 45%;
+    margin: 0px 140px 0px 50px;
+}
+.location{
+     color: #8f7759;
+     font-size: xx-large;
+}
+.img-loc{
+    margin: 0px 0px 50px 0px ;
+}
+.address{
+     color: #ffffff;
+     font-size: large;
+     margin: 15px 0px 0px 0px;
+}
+.open{
+      color: #8f7759;
+     font-size: xx-large;
+     margin: 45px 0px 0px 0px;
+}
+.opening{
+      color: #ffffff;
+     font-size: large;
+     margin: 15px 0px 0px 0px;
+}
+.call{
+       color: #8f7759;
+     font-size: xx-large;
+     margin: 40px 0px 0px 0px;
+}
+.number{
+       color: #ffffff;
+     font-size: large;
+     margin: 15px 0px 0px 0px;
+}
+.table{
+       color: #8f7759;
+     font-size: xx-large;
+     margin: 40px 0px 0px 0px;
+}
+.res-table{
+       color: #ffffff;
+     font-size: large;
+     margin: 15px 0px 0px 0px;
+}
+
+/* FOOTER POTION ..................................... */
+
+.footer{
+    width: 100%;
+    display: flex;
+    background: #000000;
+    text-align: center;
+}
+.footer-box{
+    width: 50%;
+
+}
+.f-p{
+ text-align: center;
+ font-size: large;
+ font-weight: 15px;
+ color: #ffffff;
+}
+.f-logo{
+  text-align: center;
+  justify-self: center;
+  justify-content: center;
+  margin: 0px 0px 20px 0px ;
+}
+.links{
+    width: 20%;
+}
+.imp{
+    color: #8f7759;
+    font-size: x-large;
+    font-weight: 20px;
+}
+.footer-link{
+    margin: 50px 0px 0px 0px;
+}
+.footer-link a {
+    text-decoration: none;
+    color: #ffffff;
+}
+li{
+    margin: 0px 0px 15px 0px;
+}
+.footer-link li a:hover {
+    color: #8f7759;
+}
+.f-info{
+    text-align: center;
+    margin: 0px 0px 120px 0px;
+    
+    
+}
+.phone{
+    color: #ffffff;
+    margin: 50px 30px 0px 0px;
+}
+.f-email{
+    color: #ffffff;
+    margin: 20px 30px 0px 0px;
+    font-size: large;
+}
+.timing{
+    color: #ffffff;
+    margin: 20px 30px 0px 0px;
+}
+.f-email:hover{
+    color: #8f7759;
+    cursor: pointer;
+}
+.phone:hover{
+    color: #8f7759;
+    cursor: pointer;
+}
+html {
+  scroll-behavior: smooth;
+}

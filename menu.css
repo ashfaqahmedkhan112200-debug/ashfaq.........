@@ -144,10 +144,15 @@
      cursor: pointer;
      font-size: larger;
      font-weight: bolder;
-     background-color: #0b2c2d;
+     background-color: #8f7759;
      border-radius: 12px;
      color: #ffffff ;
      margin: 25px 0px 0px 0px ;
+     border: 20x solid #8f7759;
+}
+.order:hover{
+     background: transparent linear-gradient(116deg, #8f7759 0%, #3c3227 100%);
+     color: #ffffff;
 }
 .banner{
     justify-self: center;
